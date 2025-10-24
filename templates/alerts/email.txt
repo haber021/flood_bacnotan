@@ -1,0 +1,1 @@
+Subject: [{{ alert.get_severity_level_display }}] {{ alert.title }}\n\nIssued at: {{ issued_at|date:'M d, Y H:i' }}\n\n{{ alert.description }}\n\n{% if actions %}Recommended Actions:\n{% for a in actions %}- {{ a }}\n{% endfor %}{% endif %}\n\n--\nFlood Monitoring System

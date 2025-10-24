@@ -1,0 +1,1 @@
+{{ alert.get_severity_level_display }}: {{ alert.title }} - {{ alert.description }}{% if actions %}\nActions: {% for a in actions %}{{ a }}{% if not forloop.last %}; {% endif %}{% endfor %}{% endif %}
